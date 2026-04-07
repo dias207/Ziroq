@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>UIUX_Project_9_UI_Kit</title>
+    <style>
+        /* UI Kit Дизайны */
+        body {
+            font-family: 'Inter', sans-serif;
+            padding: 40px;
+            background-color: #fafafa;
+        }
+
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4A90E2;
+            padding-bottom: 10px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 2-ҚАДАМ: ТҮСТЕР */
+        .color-grid {
+            display: flex;
+            gap: 20px;
+        }
+
+        .color-item {
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            border: 1px solid #eee;
+        }
+
+        .primary {
+            background-color: #4A90E2;
+        }
+
+        /* Негізгі көк */
+        .secondary {
+            background-color: #50E3C2;
+        }
+
+        /* Қосымша жалбыз */
+        .bg-color {
+            background-color: #FFFFFF;
+        }
+
+        /* Фон */
+        .text-main {
+            background-color: #2D3436;
+        }
+
+        /* Мәтін */
+        .neutral-1 {
+            background-color: #DFE6E9;
+        }
+
+        /* Сұр */
+        .neutral-2 {
+            background-color: #B2BEC3;
+        }
+
+        /* Күңгірт сұр */
+
+        /* 3-ҚАДАМ: ТИПОГРАФИКА */
+        .typo-h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin: 10px 0;
+        }
+
+        .typo-h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+
+        .typo-body {
+            font-size: 16px;
+            font-weight: 400;
+            color: #636e72;
+        }
+
+        .typo-small {
+            font-size: 12px;
+            font-weight: 400;
+            color: #b2bec3;
+        }
+
+        /* 4-ҚАДАМ: КОМПОНЕНТТЕР */
+        .comp-box {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Батырмалар */
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: #4A90E2;
+            color: white;
+        }
+
+        .btn-hover {
+            background: #357ABD;
+            color: white;
+        }
+
+        /* Hover күйі */
+        .btn-disabled {
+            background: #DFE6E9;
+            color: #B2BEC3;
+            cursor: not-allowed;
+        }
+
+        /* Енгізу өрісі */
+        .input-field {
+            width: 300px;
+            padding: 12px;
+            border: 2px solid #DFE6E9;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        /* Карточка */
+        .card {
+            width: 280px;
+            padding: 16px;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-tag {
+            font-size: 10px;
+            background: #E1F5FE;
+            color: #01579B;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>03_UI_Kit: StudyFlow жүйесі</h1>
+
+    <!-- ТҮСТЕР ПАЛИТРАСЫ -->
+    <section>
+        <h2>1. Түстер палитрасы (Colors)</h2>
+        <div class="color-grid">
+            <div class="color-item">
+                <div class="swatch primary"></div>#4A90E2<br>Primary
+            </div>
+            <div class="color-item">
+                <div class="swatch secondary"></div>#50E3C2<br>Secondary
+            </div>
+            <div class="color-item">
+                <div class="swatch bg-color"></div>#FFFFFF<br>Background
+            </div>
+            <div class="color-item">
+                <div class="swatch text-main"></div>#2D3436<br>Text
+            </div>
+            <div class="color-item">
+                <div class="swatch neutral-1"></div>#DFE6E9<br>Neutral 1
+            </div>
+            <div class="color-item">
+                <div class="swatch neutral-2"></div>#B2BEC3<br>Neutral 2
+            </div>
+        </div>
+    </section>
+
+    <!-- ТИПОГРАФИКА -->
+    <section>
+        <h2>2. Типографика (Typography)</h2>
+        <div class="typo-h1">Тақырып 1 (Inter Bold, 32px)</div>
+        <div class="typo-h2">Тақырып 2 (Inter Semibold, 24px)</div>
+        <div class="typo-body">Негізгі мәтін (Inter Regular, 16px). Бұл жерде қосымшаның сипаттамасы жазылады.</div>
+        <div class="typo-small">Ұсақ мәтін (Inter Regular, 12px). Уақыт немесе дедлайн үшін.</div>
+    </section>
+
+    <!-- КОМПОНЕНТТЕР -->
+    <section>
+        <h2>3. Интерфейс компоненттері</h2>
+        <div class="comp-box">
+            <div>
+                <h3>Батырмалар (Buttons)</h3>
+                <button class="btn btn-primary">Негізгі батырма</button>
+                <button class="btn btn-hover">Үстіне апарғанда</button>
+                <button class="btn btn-disabled">Белсенді емес</button>
+            </div>
+
+            <div>
+                <h3>Енгізу өрісі (Input)</h3>
+                <input type="text" class="input-field" placeholder="Тапсырма атауын жазыңыз...">
+            </div>
+
+            <div>
+                <h3>Карточка (Card)</h3>
+                <div class="card">
+                    <span class="card-tag">Математика</span>
+                    <h4 style="margin: 10px 0;">№4 Лабораториялық жұмыс</h4>
+                    <p class="typo-small">Дедлайн: ертең, 18:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
